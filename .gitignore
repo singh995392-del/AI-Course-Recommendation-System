@@ -1,0 +1,24 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+residual/
+mooccube_merged.csv
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
