@@ -3,4 +3,5 @@ An AI-powered E-Learning Recommendation System that suggests personalized course
 Developed by Shivam Kumar (B.Tech AI & ML, CT Group of Institutions) as an AI-based E-Learning Recommendation System project using Machine Learning and Flask.
 
 Author 
+
 Shivam Kumar 
