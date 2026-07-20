@@ -40,6 +40,4 @@ README.md
 
 B.Tech Artificial Intelligence & Machine Learning
 
-CT Group of Institutions
-
-Session: 2025–2029
+IBM PBEL PROGRAM INTERNSHIP 
